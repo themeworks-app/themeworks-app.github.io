@@ -1,0 +1,33 @@
+:root { --ink:#0E3B43; --coral:#FF6B4A; --cream:#F6EFE4; --sea:#7FD1B9; --night:#0A1A1F; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Segoe UI", Roboto, sans-serif; background: var(--cream); color: var(--ink); line-height:1.55; }
+a { color: #C2401F; }
+.top { display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; align-items:center; max-width:1040px; margin:0 auto; padding:18px 20px; }
+.brand { display:flex; align-items:center; gap:10px; text-decoration:none; }
+.brand img { border-radius:9px; }
+.wm { font-weight:800; font-size:1.35rem; color:var(--ink); letter-spacing:-0.02em; }
+.wm b { color: var(--coral); }
+nav { display:flex; gap:18px; }
+nav a { color: var(--ink); text-decoration:none; font-weight:600; }
+main { max-width:1040px; margin:0 auto; padding:0 20px 40px; }
+.hero { text-align:center; padding:32px 0 24px; }
+.hero-icon { border-radius:27px; box-shadow:0 12px 30px rgba(14,59,67,.25); }
+h1 { font-size: clamp(2rem, 6vw, 3.4rem); line-height:1.1; letter-spacing:-0.03em; margin:22px 0 12px; }
+h1 em { font-style:normal; color: var(--coral); }
+.lead { font-size:1.15rem; max-width:640px; margin:0 auto; }
+.soon { display:inline-block; margin-top:20px; background:var(--ink); color:var(--cream); padding:10px 20px; border-radius:999px; font-weight:700; }
+.strip { display:flex; gap:14px; overflow-x:auto; padding:10px 2px 18px; scroll-snap-type:x mandatory; }
+.strip img { width:170px; height:255px; object-fit:cover; border-radius:20px; flex:0 0 auto; scroll-snap-align:start; box-shadow:0 6px 16px rgba(14,59,67,.18); }
+.cards { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:16px; margin-top:20px; }
+.cards article { background:#fff; border-radius:20px; padding:20px; }
+.cards h2 { margin:0 0 6px; font-size:1.15rem; }
+.cards p { margin:0; }
+.price { background:var(--ink); color:var(--cream); border-radius:24px; padding:26px; margin-top:24px; }
+.price h2 { margin-top:0; }
+.text { max-width:760px; }
+.text h1 { font-size: clamp(1.8rem, 5vw, 2.6rem); }
+.text h2 { margin-top:28px; font-size:1.25rem; }
+.meta { color:#4a6a70; }
+footer { text-align:center; padding:28px 20px 40px; font-size:.9rem; color:#4a6a70; }
+@media (max-width:480px) { .top { justify-content:center; } nav { width:100%; justify-content:center; } }
